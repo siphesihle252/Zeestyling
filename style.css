@@ -32,3 +32,40 @@
     min-height: 280px;
   }
 }
+
+/* ZEESTYLING - SERVICE PHOTOGRAPHY */
+
+.service-card {
+  padding: 0;
+  overflow: hidden;
+  min-height: unset;
+}
+
+.service-image {
+  display: block;
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+}
+
+.service-card-content {
+  padding: 25px;
+}
+
+.service-card-content .card-number {
+  margin-bottom: 20px;
+}
+
+.service-card h3 {
+  margin-bottom: 10px;
+}
+
+@media (max-width: 760px) {
+  .service-image {
+    height: 210px;
+  }
+
+  .service-card-content {
+    padding: 22px;
+  }
+}
